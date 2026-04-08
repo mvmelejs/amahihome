@@ -1,0 +1,44 @@
+<svg viewBox="0 0 200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dragonfly -->
+
+  <!-- Antennae -->
+  <path d="M95 68 C90 55, 85 45, 78 38" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+  <path d="M105 68 C110 55, 115 45, 122 38" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+
+  <!-- Head -->
+  <circle cx="100" cy="75" r="7" stroke="currentColor" stroke-width="1.8" fill="none"/>
+
+  <!-- Thorax -->
+  <ellipse cx="100" cy="95" rx="8" ry="12" stroke="currentColor" stroke-width="1.8" fill="none"/>
+
+  <!-- Upper Wings (outer) -->
+  <path d="M92 88 C75 72, 42 60, 22 68 C18 70, 20 78, 28 82 C48 90, 75 92, 92 92" stroke="currentColor" stroke-width="1.8" fill="none"/>
+  <path d="M108 88 C125 72, 158 60, 178 68 C182 70, 180 78, 172 82 C152 90, 125 92, 108 92" stroke="currentColor" stroke-width="1.8" fill="none"/>
+
+  <!-- Upper Wings (inner vein) -->
+  <path d="M92 90 C78 80, 52 72, 32 76 C28 77, 30 82, 36 84 C52 88, 76 91, 92 92" stroke="currentColor" stroke-width="1.2" fill="none"/>
+  <path d="M108 90 C122 80, 148 72, 168 76 C172 77, 170 82, 164 84 C148 88, 124 91, 108 92" stroke="currentColor" stroke-width="1.2" fill="none"/>
+
+  <!-- Lower Wings (outer) -->
+  <path d="M92 96 C72 90, 40 88, 24 98 C20 101, 24 108, 32 110 C52 114, 78 108, 92 100" stroke="currentColor" stroke-width="1.8" fill="none"/>
+  <path d="M108 96 C128 90, 160 88, 176 98 C180 101, 176 108, 168 110 C148 114, 122 108, 108 100" stroke="currentColor" stroke-width="1.8" fill="none"/>
+
+  <!-- Lower Wings (inner vein) -->
+  <path d="M92 98 C76 94, 50 94, 34 100 C30 102, 34 106, 40 108 C56 111, 78 106, 92 100" stroke="currentColor" stroke-width="1.2" fill="none"/>
+  <path d="M108 98 C124 94, 150 94, 166 100 C170 102, 166 106, 160 108 C144 111, 122 106, 108 100" stroke="currentColor" stroke-width="1.2" fill="none"/>
+
+  <!-- Abdomen segments -->
+  <ellipse cx="100" cy="112" rx="5" ry="4" stroke="currentColor" stroke-width="1.8" fill="none"/>
+  <ellipse cx="100" cy="122" rx="4.5" ry="4" stroke="currentColor" stroke-width="1.8" fill="none"/>
+  <ellipse cx="100" cy="132" rx="4" ry="4" stroke="currentColor" stroke-width="1.8" fill="none"/>
+  <ellipse cx="100" cy="141" rx="3.5" ry="3.5" stroke="currentColor" stroke-width="1.8" fill="none"/>
+  <ellipse cx="100" cy="149" rx="3" ry="3" stroke="currentColor" stroke-width="1.8" fill="none"/>
+  <ellipse cx="100" cy="156" rx="2.5" ry="2.5" stroke="currentColor" stroke-width="1.8" fill="none"/>
+  <path d="M100 159 L100 168" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- AMAHÍ text -->
+  <text x="100" y="210" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="42" font-weight="600" letter-spacing="8" fill="currentColor">AMAH&#205;</text>
+
+  <!-- HOME text -->
+  <text x="100" y="235" text-anchor="middle" font-family="'DM Sans', Helvetica, sans-serif" font-size="16" font-weight="400" letter-spacing="10" fill="currentColor">HOME</text>
+</svg>
