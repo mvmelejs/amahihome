@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Collection — Amahí Home</title>
+  <meta name="description" content="Handwoven Peruvian frazada pillow covers. One-of-a-kind small-batch textiles from the Andes, available for wholesale.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=6">
+  <style>
+    .collection-hero {
+      margin-top: 116px;
+      padding: 72px 40px 56px;
+      text-align: center;
+      background-color: var(--color-bg);
+      border-bottom: 1px solid var(--color-border);
+    }
+    .collection-hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(40px, 5vw, 64px);
+      font-weight: 300;
+      letter-spacing: -0.01em;
+      margin-bottom: 16px;
+    }
+    .collection-hero p {
+      font-family: var(--font-sans);
+      font-size: 15px;
+      font-weight: 300;
+      color: var(--color-text-light);
+      max-width: 480px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+    .collection-page {
+      padding: 64px 40px 100px;
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+    .collection-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+    @media (max-width: 1024px) {
+      .collection-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (max-width: 768px) {
+      .collection-hero { margin-top: 100px; padding: 48px 24px 40px; }
+      .collection-page { padding: 40px 24px 80px; }
+      .collection-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    }
+    @media (max-width: 480px) {
+      .collection-grid { grid-template-columns: 1fr; }
+    }
+    .product-slot.empty {
+      aspect-ratio: 4 / 5;
+      background-color: var(--color-bg-sand);
+      border: 1px dashed var(--color-border);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    <p>Handwoven in the Peruvian Andes &nbsp;|&nbsp; Trade &amp; Wholesale Inquiries Welcome</p>
+  </div>
+
+  <!-- NAVIGATION -->
+  <header class="site-header">
+    <nav class="nav-container">
+      <button class="mobile-menu-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <a href="index.html" class="logo">
+        <img src="images/logo.svg" alt="Amahí Home" class="logo-img">
+      </a>
+      <ul class="nav-links nav-left">
+        <li><a href="index.html#collection">The Collection</a></li>
+        <li><a href="index.html#story">Our Story</a></li>
+        <li><a href="index.html#trade">Partnerships</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+        <li><a href="index.html#contact">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MOBILE NAV OVERLAY -->
+  <div class="mobile-nav-overlay">
+    <button class="mobile-nav-close" aria-label="Close menu">&times;</button>
+    <img src="images/logo.svg" alt="Amahí Home" class="mobile-nav-logo">
+    <ul class="mobile-nav-links">
+      <li><a href="index.html#collection">The Collection</a></li>
+      <li><a href="index.html#story">Our Story</a></li>
+      <li><a href="index.html#trade">Partnerships</a></li>
+      <li><a href="index.html#faq">FAQ</a></li>
+      <li><a href="index.html#contact">Contact Us</a></li>
+    </ul>
+  </div>
+
+  <!-- PAGE HEADER -->
+  <div class="collection-hero">
+    <h1>The Collection</h1>
+    <p>Handwoven frazada pillow covers from the Peruvian Andes. Each piece is one of a kind.</p>
+  </div>
+
+  <!-- PRODUCT GRID — 4 columns × 9 rows = 36 products -->
+  <div class="collection-page">
+    <div class="collection-grid">
+
+      <!-- ROW 1 -->
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-1.webp" type="image/webp"><img src="images/col-1.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-2.webp" type="image/webp"><img src="images/col-2.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-3.webp" type="image/webp"><img src="images/col-3.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-4.webp" type="image/webp"><img src="images/col-4.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+
+      <!-- ROW 2 -->
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-5.webp" type="image/webp"><img src="images/col-5.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-6.webp" type="image/webp"><img src="images/col-6.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-7.webp" type="image/webp"><img src="images/col-7.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-8.webp" type="image/webp"><img src="images/col-8.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+
+      <!-- ROW 3 -->
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-9.webp" type="image/webp"><img src="images/col-9.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-10.webp" type="image/webp"><img src="images/col-10.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-11.webp" type="image/webp"><img src="images/col-11.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-12.webp" type="image/webp"><img src="images/col-12.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+
+      <!-- ROW 4 -->
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-13.webp" type="image/webp"><img src="images/col-13.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-14.webp" type="image/webp"><img src="images/col-14.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-15.webp" type="image/webp"><img src="images/col-15.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-16.webp" type="image/webp"><img src="images/col-16.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+
+      <!-- ROW 5 -->
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-17.webp" type="image/webp"><img src="images/col-17.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-18.webp" type="image/webp"><img src="images/col-18.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-19.webp" type="image/webp"><img src="images/col-19.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-20.webp" type="image/webp"><img src="images/col-20.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+
+      <!-- ROW 6 -->
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-21.webp" type="image/webp"><img src="images/col-21.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-22.webp" type="image/webp"><img src="images/col-22.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-23.webp" type="image/webp"><img src="images/col-23.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-24.webp" type="image/webp"><img src="images/col-24.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+
+      <!-- ROW 7 -->
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-25.webp" type="image/webp"><img src="images/col-25.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-26.webp" type="image/webp"><img src="images/col-26.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-27.webp" type="image/webp"><img src="images/col-27.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-28.webp" type="image/webp"><img src="images/col-28.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+
+      <!-- ROW 8 -->
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-29.webp" type="image/webp"><img src="images/col-29.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-30.webp" type="image/webp"><img src="images/col-30.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-31.webp" type="image/webp"><img src="images/col-31.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-32.webp" type="image/webp"><img src="images/col-32.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+
+      <!-- ROW 9 -->
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-33.webp" type="image/webp"><img src="images/col-33.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-34.webp" type="image/webp"><img src="images/col-34.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-35.webp" type="image/webp"><img src="images/col-35.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+      <a href="#" class="product-card"><div class="product-image-wrap"><picture><source srcset="images/col-36.webp" type="image/webp"><img src="images/col-36.webp" alt="Handwoven frazada pillow cover" loading="lazy"></picture></div></a>
+
+    </div>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true">
+    <button class="lightbox-close" aria-label="Close">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <button class="lightbox-nav lightbox-prev" aria-label="Previous">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <img id="lightbox-img" src="" alt="">
+    <button class="lightbox-nav lightbox-next" aria-label="Next">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+    <div class="lightbox-counter" id="lightbox-counter"></div>
+  </div>
+
+  <script>
+    // Mobile menu
+    const menuToggle = document.querySelector('.mobile-menu-toggle');
+    const overlay = document.querySelector('.mobile-nav-overlay');
+    const closeBtn = document.querySelector('.mobile-nav-close');
+    menuToggle.addEventListener('click', () => overlay.classList.add('active'));
+    closeBtn.addEventListener('click', () => overlay.classList.remove('active'));
+    overlay.querySelectorAll('a').forEach(a => a.addEventListener('click', () => overlay.classList.remove('active')));
+
+    // Header scroll
+    const header = document.querySelector('.site-header');
+    const announcementBar = document.querySelector('.announcement-bar');
+    window.addEventListener('scroll', () => {
+      const scrolled = window.scrollY > 60;
+      header.classList.toggle('scrolled', scrolled);
+      announcementBar.classList.toggle('hidden', scrolled);
+    });
+
+    // Lightbox
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCounter = document.getElementById('lightbox-counter');
+    const lightboxClose = document.querySelector('.lightbox-close');
+    const lightboxPrev = document.querySelector('.lightbox-prev');
+    const lightboxNext = document.querySelector('.lightbox-next');
+
+    const productCards = Array.from(document.querySelectorAll('.product-card'));
+    const images = productCards.map(card => ({
+      src: card.querySelector('source[type="image/webp"]')?.srcset || card.querySelector('img').src,
+      alt: card.querySelector('img').alt
+    }));
+    let currentIndex = 0;
+
+    function showImage(index) {
+      currentIndex = (index + images.length) % images.length;
+      lightboxImg.style.opacity = '0';
+      setTimeout(() => {
+        lightboxImg.src = images[currentIndex].src;
+        lightboxImg.alt = images[currentIndex].alt;
+        lightboxImg.style.opacity = '1';
+      }, 150);
+      lightboxCounter.textContent = (currentIndex + 1) + ' / ' + images.length;
+    }
+
+    function openLightbox(index) {
+      showImage(index);
+      lightbox.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    productCards.forEach((card, i) => {
+      card.addEventListener('click', e => { e.preventDefault(); openLightbox(i); });
+    });
+
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightboxPrev.addEventListener('click', e => { e.stopPropagation(); showImage(currentIndex - 1); });
+    lightboxNext.addEventListener('click', e => { e.stopPropagation(); showImage(currentIndex + 1); });
+    lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', e => {
+      if (!lightbox.classList.contains('active')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') showImage(currentIndex - 1);
+      if (e.key === 'ArrowRight') showImage(currentIndex + 1);
+    });
+  </script>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="images/logo.svg" alt="Amahí Home" class="footer-logo">
+      </div>
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="collection.html">The Collection</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>About</h4>
+          <ul>
+            <li><a href="index.html#story">Our Story</a></li>
+            <li><a href="index.html#trade">Partnerships</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Help</h4>
+          <ul>
+            <li><a href="index.html#faq">FAQ</a></li>
+            <li><a href="wholesale.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Follow</h4>
+          <ul>
+            <li>
+              <a href="https://www.instagram.com/amahihome/" target="_blank" rel="noopener noreferrer" class="footer-social">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                Instagram
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Amah&#237; Home. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
